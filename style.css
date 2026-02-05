@@ -1,0 +1,394 @@
+/* =========================================
+   სისტემური სტილები (ნუ შეეხებით ამ ნაწილს)
+   ჩამოსქროლეთ ქვემოთ დავალების შესასრულებლად
+   ========================================= */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', 'Noto Sans Georgian', sans-serif;
+    height: 100vh;
+    overflow: hidden;
+    color: #333;
+}
+
+.layout-container {
+    display: flex;
+    height: 100%;
+}
+
+/* Instructions Panel */
+.instructions-panel {
+    width: 350px;
+    background-color: #1e1e24; /* Dark sidebar */
+    color: #f0f0f0;
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid #333;
+    flex-shrink: 0;
+    overflow-y: auto;
+    box-shadow: 4px 0 15px rgba(0,0,0,0.1);
+    z-index: 10;
+}
+
+.header {
+    background-color: #2b2b36;
+    padding: 20px;
+    border-bottom: 1px solid #444;
+}
+
+.header h1 {
+    font-size: 1.2rem;
+    color: #61dafb;
+    margin-bottom: 5px;
+}
+
+.header p {
+    font-size: 0.9rem;
+    opacity: 0.7;
+}
+
+.content {
+    padding: 24px;
+    flex-grow: 1;
+    line-height: 1.6;
+}
+
+.content h2 {
+    font-size: 1rem;
+    margin-bottom: 16px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #a0a0a0;
+}
+
+.content ol {
+    padding-left: 20px;
+    margin-bottom: 24px;
+}
+
+.content li {
+    margin-bottom: 12px;
+    font-size: 0.95rem;
+}
+
+code {
+    background-color: #333;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-family: 'Courier New', monospace;
+    color: #ff9e64;
+}
+
+.tip {
+    background-color: rgba(97, 218, 251, 0.1);
+    border-left: 3px solid #61dafb;
+    padding: 12px;
+    font-size: 0.9rem;
+    border-radius: 4px;
+    margin-top: 20px;
+}
+
+.footer {
+    padding: 16px;
+    background-color: #25252d;
+    border-top: 1px solid #333;
+}
+
+.nav-buttons {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-btn {
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+.nav-btn.next {
+    background-color: #61dafb;
+    color: #1e1e24;
+}
+
+.nav-btn.next:hover {
+    background-color: #4fa8c7;
+}
+
+.nav-btn.prev {
+    background-color: transparent;
+    border: 1px solid #444;
+    color: #aaa;
+}
+
+.nav-btn.prev:hover {
+    border-color: #666;
+    color: #fff;
+}
+
+/* Result Panel */
+.result-panel {
+    flex-grow: 1;
+    background-color: #f5f5f7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    background-image: radial-gradient(#e0e0e0 1px, transparent 1px);
+    background-size: 20px 20px;
+    overflow-y: auto;
+}
+
+.workspace {
+    padding: 40px;
+    width: 100%;
+    max-width: 800px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+/* =========================================
+   სტუდენტის სამუშაო სივრცე
+   ========================================= */
+
+/* ----------------------------------
+   დავალება 1: ყუთის სტილები
+   (index.html)
+   ---------------------------------- */
+.box {
+    background-color: #f80f0f; 
+    width: 200px;           
+    height: 100px;
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    transition: all 0.3s ease; 
+    cursor: pointer;
+    color: white;
+    align-items: center;
+    border-radius: 10px;
+
+}
+
+.box:hover {
+    transform: scale(1.05);
+}
+
+/* ----------------------------------
+   დავალება 2: ტექსტი და ფონტები
+   (task2.html)
+   ---------------------------------- */
+.text-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    max-width: 500px;
+    text-align:center
+}
+
+.main-title {
+    /* დაწერე კოდი აქ */
+    color: #333;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.description {
+    /* დაწერე კოდი აქ */
+    color: #666;
+    line-height: 1.5;
+}
+
+.highlight {
+    /* დაწერე კოდი აქ */
+    color: #007bff;
+    text-decoration: underline;
+
+}
+
+/* ----------------------------------
+   დავალება 3: ჩარჩოები (Borders)
+   (task3.html)
+   ---------------------------------- */
+.border-box {
+    width: 200px;
+    height: 200px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 5px solid #61dafb;
+    border-radius: 50%;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    /* დაწერე კოდი აქ */
+}
+
+/* ----------------------------------
+   დავალება 4: Flexbox
+   (task4.html)
+   ---------------------------------- */
+.flex-container {
+    background-color: white;
+    width: 100%;
+    height: 300px;
+    border-radius: 8px;
+    display: flex; 
+    /* შეცვალე flex-ით */
+    /* დაამატე flex თვისებები აქ */
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px;
+    gap: 10px;
+}
+
+.flex-item {
+    width: 60px;
+    height: 60px;
+    background-color: #61dafb;
+    border-radius: 4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    color: #fff;
+    text-shadow: 0 1px 2px rgba(0,0,0,0.2);
+}
+
+/* ----------------------------------
+   დავალება 5: Hover ეფექტები
+   (task5.html)
+
+   ---------------------------------- */
+.btn {
+    padding: 15px 30px;
+    background-color: #333;
+    color: white;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: all 0.3s;
+}
+
+/* დაწერე .btn:hover ქვემოთ */
+.btn:hover {
+    background-color:#61dafb ;
+    color: #1e1e24;
+    transform: translateY(-5px);
+}
+
+/* ----------------------------------
+   დავალება 6: სიები (Lists)
+   (task6.html)
+   ---------------------------------- */
+.custom-list {
+    /* სტილები სიისთვის */
+    background-color: white;
+    padding: 20px 20px 20px 40px;
+    border-radius: 8px;
+    width: 300px;
+    list-style-type:none;
+    border-left: 3px solid #61dafb;
+    padding-left: 10px;
+}
+
+.custom-list li {
+    /* სტილები სიის ელემენტისთვის */
+    margin-bottom: 10px;
+}
+
+/* ----------------------------------
+   დავალება 7: ფორმები (Inputs)
+   (task7.html)
+   ---------------------------------- */
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 300px;
+}
+
+.styled-input {
+    padding: 10px;
+    border: 2px solid ##eee;
+    border-radius: 4px;
+    font-size: 16px;
+    box-shadow: inset 0 1px 3px rgba(2, 3, 0, 0.5);
+}
+
+
+.styled-input:focus {
+        outline:none;
+        border-color: #61dafb;
+}
+        
+
+/* ----------------------------------
+   დავალება 8: პოზიციონირება (Absolute)
+   (task8.html)
+   ---------------------------------- */
+.parent-box {
+    width: 300px;
+    height: 300px;
+    background-color: #e0e0e0;
+    position: relative; /* მშობელი */
+    border-radius: 8px;
+}
+
+.child-box {
+    width: 80px;
+    height: 80px;
+    background-color: #ff6b6b;
+    border-radius: 50%;
+    position: absolute; /* შეცვალე absolute-ით */
+    top: -20px;
+    right: -20px;
+}
+
+/* ----------------------------------
+   დავალება 9: ფონის სურათები (Backgrounds)
+   (task9.html)
+   ---------------------------------- */
+.hero-section {
+    width: 100%;
+    height: 300px;
+    background: linear-gradient(to right, #61dafb, #2b2b36);
+    justify-content: center;
+    align-items: center;
+    color: rgb(160, 64, 64);
+    font-size: 24px;
+    font-weight: bold;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+    border-radius: 8px;
+}
+
+/* ----------------------------------
+   დავალება 10: ანიმაცია (Animation)
+   (task10.html)
+   ---------------------------------- */
+.bouncing-ball {
+    width: 50px;
+    height: 50px;
+    background-color: #ffd93d;
+    border-radius: 50%;
+    position: relative;
+    /* დაამატე animation property */
+    animation: bounce 2s infinite ease-in-out;
+    
+}
+
+@keyframes bounce {
+    /* დაწერე keyframes აქ */
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(100px); }
+}
